@@ -1,0 +1,35 @@
+{
+  "jobs": [
+    {
+      "jobTitle": "qwertyui",
+      "companyName": "qwertyui",
+      "location": "sdfghj",
+      "category": "ertyu",
+      "salary": "234567",
+      "jobType": "dfgh",
+      "experience": "zxcvb",
+      "id": "4M5vEqyq-Pw"
+    },
+    {
+      "jobTitle": "qwertyui",
+      "companyName": "qwertyui",
+      "location": "sdfghj",
+      "category": "ertyu",
+      "salary": "234567",
+      "jobType": "qwertyui",
+      "experience": "12345",
+      "id": "X2-eZLpOXdo"
+    },
+    {
+      "jobTitle": "qwertyui",
+      "companyName": "qwertyui",
+      "location": "sdfghj",
+      "category": "ertyu",
+      "salary": "234567",
+      "jobType": "dfgh",
+      "experience": "6",
+      "id": "uUonLB3glxo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
